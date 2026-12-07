@@ -13,6 +13,14 @@
       "category" :"Puzzle"
     },
     {
+      "name":"DotSnake Classic",
+      "package" : "com.infinity.dots.nake.classic.game",
+      "is_visible" : true,
+      "icon" :"https://vrundavan064.github.io/app_icons/appicon_dotsnake.jpg",
+      "banner" :"https://vrundavan064.github.io/app_banners/app_banner_dotsnake.png",
+      "category" :"Casual"
+    },
+    {
       "name":"Arrows – Puzzle Escape",
       "package" : "com.infinity.arrowspuzzleescape",
       "is_visible" : true,
