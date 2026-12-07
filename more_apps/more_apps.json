@@ -16,7 +16,7 @@
       "name":"DotSnake Classic",
       "package" : "com.infinity.dots.nake.classic.game",
       "is_visible" : true,
-      "icon" :"https://vrundavan064.github.io/app_icons/appicon_dotsnake.jpg",
+      "icon" :"https://vrundavan064.github.io/app_icons/appicon_dotsnake.png",
       "banner" :"https://vrundavan064.github.io/app_banners/app_banner_dotsnake.png",
       "category" :"Casual"
     },
