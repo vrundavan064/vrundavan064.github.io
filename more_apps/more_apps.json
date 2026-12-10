@@ -2,16 +2,7 @@
   "show_more_apps" : true,
   "title" : "More Games",
   "raw_count" : 5,
-  "apps" : [
-    {
-      "name":"Laser Reflection Puzzle",
-      "package" : "com.infinity.laserreflectionpuzzle",
-      "is_visible" : true,
-      "icon" :"https://vrundavan064.github.io/app_icons/laser.png",
-      "banner" :"https://vrundavan064.github.io/app_banners/laser.png",
-      "category" :"Puzzle"
-    }
-  ],
+  "apps" : [  ],
   "games" : [
     {
       "name":"Card Shuffle Sort",
@@ -43,14 +34,6 @@
       "is_visible" : true,
       "icon" :"https://vrundavan064.github.io/app_icons/loopflow.png",
       "banner" :"https://vrundavan064.github.io/app_banners/loopflow.jpg",
-      "category" :"Puzzle"
-    },
-     {
-      "name":"Laser Reflection Puzzle",
-      "package" : "com.infinity.laserreflectionpuzzle",
-      "is_visible" : true,
-      "icon" :"https://vrundavan064.github.io/app_icons/laser.png",
-      "banner" :"https://vrundavan064.github.io/app_banners/laser.png",
       "category" :"Puzzle"
     },
      {
