@@ -4,6 +4,14 @@
   "raw_count" : 5,
   "apps" : [],
   "games" : [
+     {
+      "name":"Galaxy Blazer: Space Shooter",
+      "package" : "com.infinity.game.galaxyblazer.arcade",
+      "is_visible" : true,
+      "icon" :"https://vrundavan064.github.io/app_icons/galaxy_blazer_appicon.png",
+      "banner" :"https://vrundavan064.github.io/app_banners/galaxy_blazer_banner.jpg",
+      "category" :"Arcade"
+    },
     {
       "name":"Card Shuffle Sort",
       "package" : "com.infinity.card.shuffle.sort",
