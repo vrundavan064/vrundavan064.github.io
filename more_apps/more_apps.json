@@ -13,6 +13,14 @@
       "category" :"Arcade"
     },
     {
+      "name":"Arena Survival Shooter",
+      "package" : "com.infinity.arenasurvival.shooter.arcade.game",
+      "is_visible" : true,
+      "icon" :"https://vrundavan064.github.io/app_icons/arena_survival_appicon.jpg",
+      "banner" :"https://vrundavan064.github.io/app_banners/arena_survival_banner.jpg",
+      "category" :"Arcade"
+    },
+    {
       "name":"Card Shuffle Sort",
       "package" : "com.infinity.card.shuffle.sort",
       "is_visible" : true,
